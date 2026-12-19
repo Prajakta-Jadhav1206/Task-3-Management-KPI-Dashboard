@@ -1,0 +1,6 @@
+Test Case,Expected Result,Observed Result,Evidence
+Duplicate Order IDs,0,0,Clean dataset duplicate check
+Missing Dates,0,0,Date validation
+KPI Reconciliation,PASS,PASS,kpi_reconciliation.csv
+Region Filter,East records only,PASS,Region filter check
+Month Filter,January 2026 records only,PASS,Month dropdown test - 2026-01
